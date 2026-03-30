@@ -1,0 +1,5 @@
+{
+  "name": "Arctic Flow HVAC",
+  "description": "Premium HVAC services for modern comfort and professional mastery.",
+  "requestFramePermissions": ["geolocation"]
+}
